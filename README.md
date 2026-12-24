@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**194 tools.** Links last checked on 2026-12-14.
+**195 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -115,6 +115,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [Nuttle](https://github.com/shiyue1250/nuttle) - Desktop app with a local MCP server that lets agents search the posts, chats, videos and email its user has viewed. Pick it when you want your coding agent to work from threads and chats you already read and quote the exact source. open source, self-hostable, freemium, maintainer.
 - [Offhand MCP](https://offhandapp.com/mcp) - Free MCP server that lets AI agents work together like a team, handing tasks to each other from Muse, ChatGPT, Claude, Gemini or Codex. Pick it when you want the coding agents you already use to hand work to each other and report back through one hosted MCP server. closed source, free, maintainer.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server that lets a model control a browser through Playwright. Pick it when you want an agent to browse and test web pages. Apache-2.0, self-hostable, free.
+- [Portkey Admin MCP](https://github.com/CodesWhat/portkey-admin-mcp) - MCP server for managing Portkey prompts, configs, keys, analytics and governance. Pick it when you run Portkey and want an agent to administer it. open source, self-hostable, free, maintainer.
 - [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - MIT-licensed MCP server connecting Claude Code, Codex, and MCP agents to local screen history captured by ReMynd. Pick it when you want your coding agent to look up what you saw on screen earlier while working. open source, self-hostable, free, maintainer.
 - [ScrapingRabbit MCP](https://github.com/scrapingrabbit/scrapingrabbit-mcp) - Local MCP server for the ScrapingRabbit web data API, with read-only tools for social, search, shopping and SEO data. Pick it when you want an agent to read public web data as JSON through one API key instead of running scrapers. open source, freemium, maintainer.
 - [Taskade CLI](https://github.com/taskade/cli) - CLI that connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server and checks the connection. Pick it when you want to connect a coding client to Taskade with one command and see the change before it is made. open source, freemium, maintainer.
