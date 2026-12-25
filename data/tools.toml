@@ -2133,3 +2133,14 @@ pricing = "freemium"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Memory Cloud"
+url = "https://www.memcloud.app/"
+category = "mcp"
+blurb = "Shared cloud memory across coding Agents such as Claude Code, Codex and Cursor, with a stdio MCP server for recall and write."
+pick_when = "You want a decision saved in one coding Agent to be recalled later in another."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true

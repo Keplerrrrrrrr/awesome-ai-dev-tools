@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**194 tools.** Links last checked on 2026-12-14.
+**195 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -109,6 +109,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [MCP Rust SDK](https://github.com/modelcontextprotocol/rust-sdk) - Official Rust SDK for the Model Context Protocol. Pick it when you build MCP servers or clients in Rust. custom license, self-hostable, free.
 - [MCP Servers](https://github.com/modelcontextprotocol/servers) - Reference collection of Model Context Protocol servers. Pick it when you want working examples of MCP servers to learn from or run. custom license, self-hostable, free.
 - [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) - Official TypeScript SDK for building MCP servers and clients. Pick it when you build MCP servers or clients in TypeScript. custom license, self-hostable, free.
+- [Memory Cloud](https://www.memcloud.app/) - Shared cloud memory across coding Agents such as Claude Code, Codex and Cursor, with a stdio MCP server for recall and write. Pick it when you want a decision saved in one coding Agent to be recalled later in another. closed source, paid, maintainer.
 - [Memos MCP](https://memos.day/docs/integrations/mcp/) - Separate Rust fork of usememos/memos: a hosted notebook for thoughts, photos and voice notes with a 36-tool MCP server. Pick it when you want AI agents to search, capture, and organize personal notes and voice transcripts over Streamable HTTP MCP. closed source, freemium, maintainer.
 - [Movoa](https://movoa.ai/) - Hosted Streamable HTTP MCP server for generating AI video clips with synchronized native sound, backed by MIT Python and Node MCP SDKs. Pick it when you want coding agents to trigger AI video generation with native audio over Streamable HTTP MCP instead of custom job-polling scripts. closed source, freemium, maintainer.
 - [NENE Video Claude Motion MCP](https://nene.video/claude-motion) - Hosted Streamable HTTP MCP server with an MIT stdio bridge for code-rendered motion graphics and WebM video exports. Pick it when you want coding agents to render launch reels and data charts as video without installing Chromium or FFmpeg. closed source, freemium, maintainer.

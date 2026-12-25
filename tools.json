@@ -1443,6 +1443,19 @@
     "pick_when": "You want agents to keep user preferences and facts."
   },
   {
+    "name": "Memory Cloud",
+    "url": "https://www.memcloud.app/",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Shared cloud memory across coding Agents such as Claude Code, Codex and Cursor, with a stdio MCP server for recall and write.",
+    "pick_when": "You want a decision saved in one coding Agent to be recalled later in another."
+  },
+  {
     "name": "Memos MCP",
     "url": "https://memos.day/docs/integrations/mcp/",
     "category": "mcp",
