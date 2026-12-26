@@ -2133,3 +2133,14 @@ pricing = "freemium"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Depot MCP"
+url = "https://depot.dev/docs/mcp"
+category = "mcp"
+blurb = "Hosted MCP server for Depot builds and CI: investigate failed builds, inspect CI runs, compare usage and search the docs."
+pick_when = "You use Depot and want your agent to find out why a build or CI run failed."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
