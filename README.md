@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**195 tools.** Links last checked on 2026-12-14.
+**197 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -180,6 +180,7 @@ Vector search, document parsing, crawling and memory for retrieval.
 - [pgvector](https://github.com/pgvector/pgvector) - Vector similarity search inside PostgreSQL. Pick it when you already use Postgres and want vectors next to your data. custom license, self-hostable, free.
 - [Qdrant](https://github.com/qdrant/qdrant) - Vector search engine with filtering, written in Rust. Pick it when you need fast vector search with metadata filters. Apache-2.0, self-hostable, free.
 - [RAGFlow](https://github.com/infiniflow/ragflow) - Open source retrieval engine with deep document understanding. Pick it when you want a ready retrieval system for complex documents. Apache-2.0, self-hostable, free.
+- [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - Reads PDFs, scans and Office files with a vision model into Markdown or your schema, with the page position of most values. Pick it when you need to check extracted values against the page, or want to self-host behind Reducto client code. open source, self-hostable, free, maintainer.
 - [sentence-transformers](https://github.com/huggingface/sentence-transformers) - Python library for text embeddings and semantic search. Pick it when you want to create embeddings with open models. Apache-2.0, self-hostable, free.
 - [Social Fetch](https://www.socialfetch.dev) - Social media data API that returns public profiles, posts, comments and transcripts as JSON. Pick it when you want live public social media data for an agent or app, with no scrapers to run. closed source, freemium.
 - [txtai](https://github.com/neuml/txtai) - All-in-one embeddings database for search and language model workflows. Pick it when you want search, embeddings and pipelines in one library. Apache-2.0, self-hostable, free.
@@ -260,6 +261,7 @@ Train and adapt open models.
 Visual builders and durable engines for AI workflows.
 
 - [Activepieces](https://github.com/activepieces/activepieces) - Open source automation tool with many integrations and AI steps. Pick it when you want an automation tool that can run on your servers. custom license, self-hostable, freemium.
+- [Alook](https://alook.ai) - Open-source team chat workspace connecting local Claude Code, Codex, and OpenCode agents via @alook/daemon with zero per-seat fees. Pick it when you want humans and local coding agents collaborating in shared channels without moving repos or keys to a cloud sandbox. open source, self-hostable, freemium, maintainer.
 - [Dify](https://github.com/langgenius/dify) - Platform for building and running LLM apps and agents with a visual editor. Pick it when you want a ready app builder with a UI and an API. custom license, self-hostable, freemium.
 - [Inngest](https://github.com/inngest/inngest) - Event-driven durable functions for background jobs and agent workflows. Pick it when you want durable steps with retries in a serverless app. custom license, self-hostable, freemium.
 - [Langflow](https://github.com/langflow-ai/langflow) - Visual builder for agents and retrieval flows built on LangChain. Pick it when you want to prototype flows visually and export them. MIT, self-hostable, free.
