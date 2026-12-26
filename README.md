@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**194 tools.** Links last checked on 2026-12-14.
+**195 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -112,6 +112,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [Memos MCP](https://memos.day/docs/integrations/mcp/) - Separate Rust fork of usememos/memos: a hosted notebook for thoughts, photos and voice notes with a 36-tool MCP server. Pick it when you want AI agents to search, capture, and organize personal notes and voice transcripts over Streamable HTTP MCP. closed source, freemium, maintainer.
 - [Movoa](https://movoa.ai/) - Hosted Streamable HTTP MCP server for generating AI video clips with synchronized native sound, backed by MIT Python and Node MCP SDKs. Pick it when you want coding agents to trigger AI video generation with native audio over Streamable HTTP MCP instead of custom job-polling scripts. closed source, freemium, maintainer.
 - [NENE Video Claude Motion MCP](https://nene.video/claude-motion) - Hosted Streamable HTTP MCP server with an MIT stdio bridge for code-rendered motion graphics and WebM video exports. Pick it when you want coding agents to render launch reels and data charts as video without installing Chromium or FFmpeg. closed source, freemium, maintainer.
+- [NeuLume OCR](https://ocr.neulume.ai/en/) - Hosted OCR with a local stdio MCP server and 7 Agent Skills for video subtitle OCR (SRT/WebVTT) and batch image OCR. Pick it when you want an agent to extract hardcoded subtitles or text from videos and batches of screenshots. closed source, paid, maintainer.
 - [Nuttle](https://github.com/shiyue1250/nuttle) - Desktop app with a local MCP server that lets agents search the posts, chats, videos and email its user has viewed. Pick it when you want your coding agent to work from threads and chats you already read and quote the exact source. open source, self-hostable, freemium, maintainer.
 - [Offhand MCP](https://offhandapp.com/mcp) - Free MCP server that lets AI agents work together like a team, handing tasks to each other from Muse, ChatGPT, Claude, Gemini or Codex. Pick it when you want the coding agents you already use to hand work to each other and report back through one hosted MCP server. closed source, free, maintainer.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server that lets a model control a browser through Playwright. Pick it when you want an agent to browse and test web pages. Apache-2.0, self-hostable, free.
