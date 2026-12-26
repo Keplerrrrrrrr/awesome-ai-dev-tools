@@ -2133,3 +2133,14 @@ pricing = "freemium"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Alook"
+url = "https://alook.ai"
+category = "workflows"
+blurb = "Open-source team chat workspace connecting local Claude Code, Codex, and OpenCode agents via @alook/daemon with zero per-seat fees."
+pick_when = "You want humans and local coding agents collaborating in shared channels without moving repos or keys to a cloud sandbox."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = true
