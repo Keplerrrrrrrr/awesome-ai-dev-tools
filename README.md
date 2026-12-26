@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**195 tools.** Links last checked on 2026-12-14.
+**199 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -116,8 +116,10 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [Nuttle](https://github.com/shiyue1250/nuttle) - Desktop app with a local MCP server that lets agents search the posts, chats, videos and email its user has viewed. Pick it when you want your coding agent to work from threads and chats you already read and quote the exact source. open source, self-hostable, freemium, maintainer.
 - [Offhand MCP](https://offhandapp.com/mcp) - Free MCP server that lets AI agents work together like a team, handing tasks to each other from Muse, ChatGPT, Claude, Gemini or Codex. Pick it when you want the coding agents you already use to hand work to each other and report back through one hosted MCP server. closed source, free, maintainer.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server that lets a model control a browser through Playwright. Pick it when you want an agent to browse and test web pages. Apache-2.0, self-hostable, free.
+- [Portkey Admin MCP](https://github.com/CodesWhat/portkey-admin-mcp) - MCP server for managing Portkey prompts, configs, keys, analytics and governance. Pick it when you run Portkey and want an agent to administer it. open source, self-hostable, free, maintainer.
 - [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - MIT-licensed MCP server connecting Claude Code, Codex, and MCP agents to local screen history captured by ReMynd. Pick it when you want your coding agent to look up what you saw on screen earlier while working. open source, self-hostable, free, maintainer.
 - [ScrapingRabbit MCP](https://github.com/scrapingrabbit/scrapingrabbit-mcp) - Local MCP server for the ScrapingRabbit web data API, with read-only tools for social, search, shopping and SEO data. Pick it when you want an agent to read public web data as JSON through one API key instead of running scrapers. open source, freemium, maintainer.
+- [Superaligned](https://github.com/superaligned-to/superaligned) - Memory that Claude Code, Codex, Cursor and other tools share over MCP, stored on your own machine. Pick it when you want what you tell one coding agent to be known by the others, and old facts replaced when they change. open source, self-hostable, freemium, maintainer.
 - [Taskade CLI](https://github.com/taskade/cli) - CLI that connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server and checks the connection. Pick it when you want to connect a coding client to Taskade with one command and see the change before it is made. open source, freemium, maintainer.
 - [traxy MCP](https://github.com/traxy-ai/traxy-plugin) - Hosted OAuth MCP server and agent plugin for traxy, an AI GTM engine for B2B prospecting, lead discovery and outbound. Pick it when you want your AI agent to find qualified B2B leads, manage ICP scoring, and run LinkedIn and email outbound via MCP. closed source, freemium, maintainer.
 - [ZeroLog Payment Monitor MCP](https://payment-monitor.zerolog.ch/) - Hosted read-only MCP server tracking live Swiss and European payment rail status (TWINT, SIC, SEPA, T2, TIPS). Pick it when you want an agent to check live Swiss or European payment outages from official status feeds without an API key. closed source, free, maintainer.
@@ -180,6 +182,7 @@ Vector search, document parsing, crawling and memory for retrieval.
 - [pgvector](https://github.com/pgvector/pgvector) - Vector similarity search inside PostgreSQL. Pick it when you already use Postgres and want vectors next to your data. custom license, self-hostable, free.
 - [Qdrant](https://github.com/qdrant/qdrant) - Vector search engine with filtering, written in Rust. Pick it when you need fast vector search with metadata filters. Apache-2.0, self-hostable, free.
 - [RAGFlow](https://github.com/infiniflow/ragflow) - Open source retrieval engine with deep document understanding. Pick it when you want a ready retrieval system for complex documents. Apache-2.0, self-hostable, free.
+- [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - Reads PDFs, scans and Office files with a vision model into Markdown or your schema, with the page position of most values. Pick it when you need to check extracted values against the page, or want to self-host behind Reducto client code. open source, self-hostable, free, maintainer.
 - [sentence-transformers](https://github.com/huggingface/sentence-transformers) - Python library for text embeddings and semantic search. Pick it when you want to create embeddings with open models. Apache-2.0, self-hostable, free.
 - [Social Fetch](https://www.socialfetch.dev) - Social media data API that returns public profiles, posts, comments and transcripts as JSON. Pick it when you want live public social media data for an agent or app, with no scrapers to run. closed source, freemium.
 - [txtai](https://github.com/neuml/txtai) - All-in-one embeddings database for search and language model workflows. Pick it when you want search, embeddings and pipelines in one library. Apache-2.0, self-hostable, free.
@@ -260,6 +263,7 @@ Train and adapt open models.
 Visual builders and durable engines for AI workflows.
 
 - [Activepieces](https://github.com/activepieces/activepieces) - Open source automation tool with many integrations and AI steps. Pick it when you want an automation tool that can run on your servers. custom license, self-hostable, freemium.
+- [Alook](https://alook.ai) - Open-source team chat workspace connecting local Claude Code, Codex, and OpenCode agents via @alook/daemon with zero per-seat fees. Pick it when you want humans and local coding agents collaborating in shared channels without moving repos or keys to a cloud sandbox. open source, self-hostable, freemium, maintainer.
 - [Dify](https://github.com/langgenius/dify) - Platform for building and running LLM apps and agents with a visual editor. Pick it when you want a ready app builder with a UI and an API. custom license, self-hostable, freemium.
 - [Inngest](https://github.com/inngest/inngest) - Event-driven durable functions for background jobs and agent workflows. Pick it when you want durable steps with retries in a serverless app. custom license, self-hostable, freemium.
 - [Langflow](https://github.com/langflow-ai/langflow) - Visual builder for agents and retrieval flows built on LangChain. Pick it when you want to prototype flows visually and export them. MIT, self-hostable, free.
