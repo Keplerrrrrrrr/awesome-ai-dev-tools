@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**195 tools.** Links last checked on 2026-12-14.
+**196 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -179,6 +179,7 @@ Vector search, document parsing, crawling and memory for retrieval.
 - [pgvector](https://github.com/pgvector/pgvector) - Vector similarity search inside PostgreSQL. Pick it when you already use Postgres and want vectors next to your data. custom license, self-hostable, free.
 - [Qdrant](https://github.com/qdrant/qdrant) - Vector search engine with filtering, written in Rust. Pick it when you need fast vector search with metadata filters. Apache-2.0, self-hostable, free.
 - [RAGFlow](https://github.com/infiniflow/ragflow) - Open source retrieval engine with deep document understanding. Pick it when you want a ready retrieval system for complex documents. Apache-2.0, self-hostable, free.
+- [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - Reads PDFs, scans and Office files with a vision model into Markdown or your schema, with the page position of most values. Pick it when you need to check extracted values against the page, or want to self-host behind Reducto client code. open source, self-hostable, free, maintainer.
 - [sentence-transformers](https://github.com/huggingface/sentence-transformers) - Python library for text embeddings and semantic search. Pick it when you want to create embeddings with open models. Apache-2.0, self-hostable, free.
 - [Social Fetch](https://www.socialfetch.dev) - Social media data API that returns public profiles, posts, comments and transcripts as JSON. Pick it when you want live public social media data for an agent or app, with no scrapers to run. closed source, freemium.
 - [txtai](https://github.com/neuml/txtai) - All-in-one embeddings database for search and language model workflows. Pick it when you want search, embeddings and pipelines in one library. Apache-2.0, self-hostable, free.
