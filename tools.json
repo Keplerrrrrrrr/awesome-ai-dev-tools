@@ -156,6 +156,19 @@
     "pick_when": "You want an agent to find the right blank U.S. form or template and its official source."
   },
   {
+    "name": "Alook",
+    "url": "https://alook.ai",
+    "category": "workflows",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Open-source team chat workspace connecting local Claude Code, Codex, and OpenCode agents via @alook/daemon with zero per-seat fees.",
+    "pick_when": "You want humans and local coding agents collaborating in shared channels without moving repos or keys to a cloud sandbox."
+  },
+  {
     "name": "Arize Phoenix",
     "url": "https://github.com/Arize-ai/phoenix",
     "category": "observability",

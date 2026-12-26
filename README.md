@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**195 tools.** Links last checked on 2026-12-14.
+**196 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -260,6 +260,7 @@ Train and adapt open models.
 Visual builders and durable engines for AI workflows.
 
 - [Activepieces](https://github.com/activepieces/activepieces) - Open source automation tool with many integrations and AI steps. Pick it when you want an automation tool that can run on your servers. custom license, self-hostable, freemium.
+- [Alook](https://alook.ai) - Open-source team chat workspace connecting local Claude Code, Codex, and OpenCode agents via @alook/daemon with zero per-seat fees. Pick it when you want humans and local coding agents collaborating in shared channels without moving repos or keys to a cloud sandbox. open source, self-hostable, freemium, maintainer.
 - [Dify](https://github.com/langgenius/dify) - Platform for building and running LLM apps and agents with a visual editor. Pick it when you want a ready app builder with a UI and an API. custom license, self-hostable, freemium.
 - [Inngest](https://github.com/inngest/inngest) - Event-driven durable functions for background jobs and agent workflows. Pick it when you want durable steps with retries in a serverless app. custom license, self-hostable, freemium.
 - [Langflow](https://github.com/langflow-ai/langflow) - Visual builder for agents and retrieval flows built on LangChain. Pick it when you want to prototype flows visually and export them. MIT, self-hostable, free.
