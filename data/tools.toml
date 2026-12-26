@@ -914,6 +914,17 @@ self_hostable = true
 maintainer = false
 
 [[tool]]
+name = "ReadAnyDoc"
+url = "https://github.com/arpitpatel25/ReadAnyDoc"
+category = "rag-and-data"
+blurb = "Reads PDFs, scans and Office files with a vision model into Markdown or your schema, with the page position of most values."
+pick_when = "You need to check extracted values against the page, or want to self-host behind Reducto client code."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
 name = "sentence-transformers"
 url = "https://github.com/huggingface/sentence-transformers"
 category = "rag-and-data"

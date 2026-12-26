@@ -1989,6 +1989,19 @@
     "pick_when": "You want a ready retrieval system for complex documents."
   },
   {
+    "name": "ReadAnyDoc",
+    "url": "https://github.com/arpitpatel25/ReadAnyDoc",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Reads PDFs, scans and Office files with a vision model into Markdown or your schema, with the page position of most values.",
+    "pick_when": "You need to check extracted values against the page, or want to self-host behind Reducto client code."
+  },
+  {
     "name": "ReMynd MCP",
     "url": "https://github.com/move37-com/remynd-mcp",
     "category": "mcp",
