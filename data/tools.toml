@@ -2133,3 +2133,14 @@ pricing = "freemium"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "NeuLume OCR"
+url = "https://ocr.neulume.ai/en/"
+category = "mcp"
+blurb = "Hosted OCR with a local stdio MCP server and 7 Agent Skills for video subtitle OCR (SRT/WebVTT) and batch image OCR."
+pick_when = "You want an agent to extract hardcoded subtitles or text from videos and batches of screenshots."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
