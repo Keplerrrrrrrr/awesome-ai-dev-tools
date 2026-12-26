@@ -1625,6 +1625,19 @@
     "pick_when": "You need to check an exported NeoMundi evidence archive independently of the originating service."
   },
   {
+    "name": "NeuLume OCR",
+    "url": "https://ocr.neulume.ai/en/",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted OCR with a local stdio MCP server and 7 Agent Skills for video subtitle OCR (SRT/WebVTT) and batch image OCR.",
+    "pick_when": "You want an agent to extract hardcoded subtitles or text from videos and batches of screenshots."
+  },
+  {
     "name": "NodeHelix",
     "url": "https://nodehelix.io/",
     "category": "llm-gateways",
