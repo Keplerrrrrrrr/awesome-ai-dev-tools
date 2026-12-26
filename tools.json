@@ -156,6 +156,19 @@
     "pick_when": "You want an agent to find the right blank U.S. form or template and its official source."
   },
   {
+    "name": "Alook",
+    "url": "https://alook.ai",
+    "category": "workflows",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Open-source team chat workspace connecting local Claude Code, Codex, and OpenCode agents via @alook/daemon with zero per-seat fees.",
+    "pick_when": "You want humans and local coding agents collaborating in shared channels without moving repos or keys to a cloud sandbox."
+  },
+  {
     "name": "Arize Phoenix",
     "url": "https://github.com/Arize-ai/phoenix",
     "category": "observability",
@@ -2002,6 +2015,19 @@
     "pick_when": "You want a ready retrieval system for complex documents."
   },
   {
+    "name": "ReadAnyDoc",
+    "url": "https://github.com/arpitpatel25/ReadAnyDoc",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Reads PDFs, scans and Office files with a vision model into Markdown or your schema, with the page position of most values.",
+    "pick_when": "You need to check extracted values against the page, or want to self-host behind Reducto client code."
+  },
+  {
     "name": "ReMynd MCP",
     "url": "https://github.com/move37-com/remynd-mcp",
     "category": "mcp",
@@ -2182,6 +2208,19 @@
     "health": "unchecked",
     "blurb": "Desktop app that runs Claude Code, Codex and Antigravity agents in parallel Git worktrees, with a built-in browser they can drive.",
     "pick_when": "You want one chat to split a job across several coding agents on macOS, or on Windows in beta."
+  },
+  {
+    "name": "Superaligned",
+    "url": "https://github.com/superaligned-to/superaligned",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Memory that Claude Code, Codex, Cursor and other tools share over MCP, stored on your own machine.",
+    "pick_when": "You want what you tell one coding agent to be known by the others, and old facts replaced when they change."
   },
   {
     "name": "Supposing",

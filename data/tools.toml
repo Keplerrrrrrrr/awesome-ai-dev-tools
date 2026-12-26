@@ -914,6 +914,17 @@ self_hostable = true
 maintainer = false
 
 [[tool]]
+name = "ReadAnyDoc"
+url = "https://github.com/arpitpatel25/ReadAnyDoc"
+category = "rag-and-data"
+blurb = "Reads PDFs, scans and Office files with a vision model into Markdown or your schema, with the page position of most values."
+pick_when = "You need to check extracted values against the page, or want to self-host behind Reducto client code."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
 name = "sentence-transformers"
 url = "https://github.com/huggingface/sentence-transformers"
 category = "rag-and-data"
@@ -2140,6 +2151,28 @@ url = "https://github.com/shiyue1250/nuttle"
 category = "mcp"
 blurb = "Desktop app with a local MCP server that lets agents search the posts, chats, videos and email its user has viewed."
 pick_when = "You want your coding agent to work from threads and chats you already read and quote the exact source."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "Superaligned"
+url = "https://github.com/superaligned-to/superaligned"
+category = "mcp"
+blurb = "Memory that Claude Code, Codex, Cursor and other tools share over MCP, stored on your own machine."
+pick_when = "You want what you tell one coding agent to be known by the others, and old facts replaced when they change."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "Alook"
+url = "https://alook.ai"
+category = "workflows"
+blurb = "Open-source team chat workspace connecting local Claude Code, Codex, and OpenCode agents via @alook/daemon with zero per-seat fees."
+pick_when = "You want humans and local coding agents collaborating in shared channels without moving repos or keys to a cloud sandbox."
 pricing = "freemium"
 open_source = true
 self_hostable = true
