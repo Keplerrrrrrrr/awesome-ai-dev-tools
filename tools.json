@@ -546,6 +546,19 @@
     "pick_when": "You train across many GPUs and need memory savings."
   },
   {
+    "name": "Depot MCP",
+    "url": "https://depot.dev/docs/mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server for Depot builds and CI: investigate failed builds, inspect CI runs, compare usage and search the docs.",
+    "pick_when": "You use Depot and want your agent to find out why a build or CI run failed."
+  },
+  {
     "name": "Dify",
     "url": "https://github.com/langgenius/dify",
     "category": "workflows",
