@@ -1872,6 +1872,19 @@
     "pick_when": "You want an agent to browse and test web pages."
   },
   {
+    "name": "Portkey Admin MCP",
+    "url": "https://github.com/CodesWhat/portkey-admin-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "MCP server for managing Portkey prompts, configs, keys, analytics and governance.",
+    "pick_when": "You run Portkey and want an agent to administer it."
+  },
+  {
     "name": "Portkey Gateway",
     "url": "https://github.com/Portkey-AI/gateway",
     "category": "llm-gateways",
