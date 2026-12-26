@@ -2146,6 +2146,17 @@ self_hostable = true
 maintainer = true
 
 [[tool]]
+name = "Superaligned"
+url = "https://github.com/superaligned-to/superaligned"
+category = "mcp"
+blurb = "Memory that Claude Code, Codex, Cursor and other tools share over MCP, stored on your own machine."
+pick_when = "You want what you tell one coding agent to be known by the others, and old facts replaced when they change."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
 name = "Alook"
 url = "https://alook.ai"
 category = "workflows"
